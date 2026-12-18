@@ -1,0 +1,71 @@
+{
+  "disclaimer": "Synthetic engineering dataset for ORBITA prototype evaluation. Not clinically validated and does not predict clinical transplant outcomes.",
+  "num_journeys": 10,
+  "num_rows": 10686,
+  "organ_distribution": {
+    "Kidney": 4,
+    "Liver": 3,
+    "Heart": 2,
+    "Lungs": 1
+  },
+  "scenario_distribution": {
+    "Normal transport": 2,
+    "GPS or network loss": 2,
+    "Low battery": 1,
+    "Unexpected transport stop": 1,
+    "Gradual cooling degradation or ice depletion": 1,
+    "Lid opening": 1,
+    "Poor initial cooling": 1,
+    "Traffic delay": 1
+  },
+  "environment_profile_distribution": {
+    "Moderate": 3,
+    "Hot and humid": 3,
+    "Hot and dry": 2,
+    "Cooler conditions": 2
+  },
+  "risk_level_distribution": {
+    "Low": 10181,
+    "High": 326,
+    "Moderate": 164,
+    "Critical": 15
+  },
+  "anomaly_label_distribution": {
+    "0": 8916,
+    "1": 1770
+  },
+  "anomaly_type_distribution": {
+    "None": 8916,
+    "Multiple anomalies": 1265,
+    "Temperature excursion": 320,
+    "Low battery": 135,
+    "Unexpected stop": 43,
+    "Lid opening": 7
+  },
+  "temperature_statistics": {
+    "internal_mean_c": 2.248,
+    "internal_std_c": 1.702,
+    "internal_min_c": 0.776,
+    "internal_max_c": 17.029,
+    "external_mean_c": 28.454,
+    "external_min_c": 12.07,
+    "external_max_c": 45.0
+  },
+  "battery_statistics": {
+    "mean_pct": 69.229,
+    "min_pct": 0.0,
+    "max_pct": 99.67
+  },
+  "tri_statistics": {
+    "mean": 10.74,
+    "std": 12.048,
+    "min": 0.63,
+    "max": 76.24
+  },
+  "missing_sensor_readings": {
+    "temperature_internal_1": 0,
+    "temperature_internal_2": 0,
+    "latitude": 1061,
+    "longitude": 1061
+  }
+}

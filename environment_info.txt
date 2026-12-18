@@ -1,0 +1,20 @@
+ORBITA ML Experiment — Recorded Training & Export Environment
+==============================================================
+
+Python Version:        3.13.7 (MSC v.1944 64 bit AMD64)
+Operating System:      Windows-11-10.0.26300-SP0
+Git Version:           2.52.0.windows.1
+
+Core Python Dependencies (exact versions used for training & verification):
+- numpy==2.4.6
+- pandas==3.0.3
+- scikit-learn==1.8.0
+- xgboost==3.4.1
+- matplotlib==3.11.2
+- joblib==1.5.3
+- pytest==9.1.1
+
+Notes:
+- Models were serialized with joblib==1.5.3 using scikit-learn==1.8.0 and xgboost==3.4.1.
+- Load saved .joblib artifacts with matching major/minor scikit-learn and xgboost versions
+  to avoid pickle/estimator version incompatibility warnings.

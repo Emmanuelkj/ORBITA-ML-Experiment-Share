@@ -1,0 +1,11 @@
+transport_id,organ_type,preservation_solution,preservation_method,cooling_method,cooling_control,environment_profile,external_temp_initial_c,planned_duration_min,actual_duration_min,reference_duration_hours,scenario_type,synthetic_route,simulation_time_window_status
+ORB-0001,Liver,HTK,Static Cold Storage,Active cooling,Manual operator control,Hot and dry,38.86,680,613,10.0,Low battery,True,early_completion
+ORB-0002,Liver,UW,Static Cold Storage,Active cooling,Manual operator control,Cooler conditions,17.73,549,647,10.0,Normal transport,True,exceeded_reference_window
+ORB-0003,Kidney,UW,Static Cold Storage,Active cooling,Manual operator control,Cooler conditions,17.95,1584,1811,30.0,GPS or network loss,True,exceeded_reference_window
+ORB-0004,Heart,UW,Static Cold Storage,Active cooling,Manual operator control,Moderate,26.58,320,305,5.0,Unexpected transport stop,True,within_planned_window
+ORB-0005,Kidney,UW,Static Cold Storage,Active cooling,Manual operator control,Hot and humid,32.06,1849,1755,30.0,Gradual cooling degradation or ice depletion,True,early_completion
+ORB-0006,Kidney,UW,Static Cold Storage,Active cooling,Manual operator control,Hot and dry,41.24,1921,1957,30.0,GPS or network loss,True,exceeded_reference_window
+ORB-0007,Liver,UW,Static Cold Storage,Active cooling,Manual operator control,Hot and humid,29.63,664,609,10.0,Lid opening,True,early_completion
+ORB-0008,Lungs,UW,Static Cold Storage,Active cooling,Manual operator control,Hot and humid,34.17,307,321,5.0,Poor initial cooling,True,exceeded_reference_window
+ORB-0009,Kidney,HTK,Static Cold Storage,Active cooling,Manual operator control,Moderate,25.3,1754,2393,30.0,Traffic delay,True,exceeded_reference_window
+ORB-0010,Heart,UW,Static Cold Storage,Active cooling,Manual operator control,Moderate,23.45,268,275,5.0,Normal transport,True,delayed_within_reference

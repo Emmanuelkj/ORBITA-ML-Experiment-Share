@@ -1,0 +1,21 @@
+{
+  "disclaimer": "Models are trained on synthetic ORBITA engineering labels. They are NOT clinically validated.",
+  "random_seed": 42,
+  "random_forest": {
+    "n_estimators": 200,
+    "max_depth": 22,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced_subsample",
+    "critical_journey_oversample_factor": 6
+  },
+  "xgboost": {
+    "n_estimators": 240,
+    "max_depth": 7,
+    "learning_rate": 0.07,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "max_delta_step": 1,
+    "critical_journey_oversample_factor": 6,
+    "anomaly_scale_pos_weight": 8.4867
+  }
+}

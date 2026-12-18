@@ -1,0 +1,80 @@
+{
+  "disclaimer": "Synthetic engineering dataset for ORBITA prototype evaluation. Not clinically validated and does not predict clinical transplant outcomes.",
+  "num_journeys": 1000,
+  "num_rows": 942875,
+  "organ_distribution": {
+    "Kidney": 350,
+    "Liver": 300,
+    "Heart": 200,
+    "Lungs": 150
+  },
+  "scenario_distribution": {
+    "Normal transport": 306,
+    "Lid opening": 83,
+    "Traffic delay": 81,
+    "Gradual cooling degradation or ice depletion": 75,
+    "Low battery": 63,
+    "Rough road": 63,
+    "GPS or network loss": 62,
+    "Poor initial cooling": 61,
+    "Overcooling": 59,
+    "Multiple simultaneous failures": 55,
+    "Unexpected transport stop": 51,
+    "Sensor malfunction": 41
+  },
+  "environment_profile_distribution": {
+    "Hot and humid": 361,
+    "Moderate": 255,
+    "Hot and dry": 244,
+    "Cooler conditions": 140
+  },
+  "risk_level_distribution": {
+    "Low": 878702,
+    "Moderate": 52001,
+    "High": 11879,
+    "Critical": 293
+  },
+  "anomaly_label_distribution": {
+    "0": 839261,
+    "1": 103614
+  },
+  "anomaly_type_distribution": {
+    "None": 839261,
+    "Multiple anomalies": 26758,
+    "Low battery": 19713,
+    "Temperature excursion": 16333,
+    "Overcooling": 15305,
+    "GPS loss": 6836,
+    "Sensor malfunction": 6136,
+    "Excessive vibration": 5298,
+    "Unexpected stop": 3447,
+    "Network loss": 3220,
+    "Lid opening": 568
+  },
+  "temperature_statistics": {
+    "internal_mean_c": 1.958,
+    "internal_std_c": 1.489,
+    "internal_min_c": -2.31,
+    "internal_max_c": 30.991,
+    "external_mean_c": 30.632,
+    "external_min_c": 10.0,
+    "external_max_c": 45.0
+  },
+  "battery_statistics": {
+    "mean_pct": 69.114,
+    "min_pct": 0.0,
+    "max_pct": 99.99
+  },
+  "tri_statistics": {
+    "mean": 10.476,
+    "std": 10.129,
+    "min": 0.54,
+    "max": 77.77
+  },
+  "missing_sensor_readings": {
+    "temperature_internal_1": 2116,
+    "temperature_internal_2": 2528,
+    "latitude": 12786,
+    "longitude": 12786
+  }
+}

@@ -1,0 +1,9 @@
+scenario_type,journeys,rows,mean_temp_internal_c,max_temp_internal_c,mean_shock_peak_g,mean_battery_pct,mean_tri,max_tri,anomaly_rate
+GPS or network loss,2,3768,1.9004,3.66,0.2273,69.4707,7.3131,18.1,0.2816
+Normal transport,2,922,1.7685,3.278,0.2262,90.6163,6.6581,16.51,0.0
+Lid opening,1,609,1.6909,4.132,0.2191,87.5045,8.1057,17.08,0.0148
+Gradual cooling degradation or ice depletion,1,1755,2.868,11.424,0.2284,66.4245,17.2596,67.87,0.1647
+Low battery,1,613,4.8973,16.982,0.2306,18.4098,26.0628,76.24,0.5498
+Poor initial cooling,1,321,1.797,7.012,0.2267,87.6038,13.4896,21.91,0.0935
+Traffic delay,1,2393,2.1176,3.862,0.2281,66.3049,9.861,25.13,0.0004
+Unexpected transport stop,1,305,1.7204,2.961,0.2012,86.961,6.377,14.58,0.141

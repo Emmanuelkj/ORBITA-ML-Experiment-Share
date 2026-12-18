@@ -1,0 +1,552 @@
+{
+  "disclaimer": "Models are trained on synthetic ORBITA engineering labels. They are NOT clinically validated.",
+  "split_summary": {
+    "split_method": "GroupShuffleSplit by transport_id",
+    "random_seed": 42,
+    "train_journeys": 700,
+    "val_journeys": 150,
+    "test_journeys": 150,
+    "total_journeys": 1000,
+    "train_rows": 662358,
+    "val_rows": 133473,
+    "test_rows": 147044
+  },
+  "results": [
+    {
+      "task": "risk_level",
+      "model": "Random Forest",
+      "split": "val",
+      "accuracy": 0.9893,
+      "precision_macro": 0.719,
+      "recall_macro": 0.6971,
+      "macro_f1": 0.7077,
+      "weighted_f1": 0.989,
+      "labels": [
+        "Critical",
+        "High",
+        "Low",
+        "Moderate"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          34,
+          0,
+          0
+        ],
+        [
+          0,
+          1137,
+          0,
+          108
+        ],
+        [
+          0,
+          0,
+          124128,
+          350
+        ],
+        [
+          0,
+          30,
+          912,
+          6774
+        ]
+      ],
+      "classification_report": {
+        "Critical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 34.0
+        },
+        "High": {
+          "precision": 0.9467110741049126,
+          "recall": 0.9132530120481928,
+          "f1-score": 0.9296811120196239,
+          "support": 1245.0
+        },
+        "Low": {
+          "precision": 0.9927063339731286,
+          "recall": 0.9971882581661017,
+          "f1-score": 0.9949422486554076,
+          "support": 124478.0
+        },
+        "Moderate": {
+          "precision": 0.9366703539823009,
+          "recall": 0.8779160186625194,
+          "f1-score": 0.9063419855499063,
+          "support": 7716.0
+        },
+        "accuracy": 0.9892562540738576,
+        "macro avg": {
+          "precision": 0.7190219405150855,
+          "recall": 0.6970893222192035,
+          "f1-score": 0.7077413365562345,
+          "support": 133473.0
+        },
+        "weighted avg": {
+          "precision": 0.9887850185347984,
+          "recall": 0.9892562540738576,
+          "f1-score": 0.9889581336532134,
+          "support": 133473.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    Critical       0.00      0.00      0.00        34\n        High       0.95      0.91      0.93      1245\n         Low       0.99      1.00      0.99    124478\n    Moderate       0.94      0.88      0.91      7716\n\n    accuracy                           0.99    133473\n   macro avg       0.72      0.70      0.71    133473\nweighted avg       0.99      0.99      0.99    133473\n"
+    },
+    {
+      "task": "risk_level",
+      "model": "Random Forest",
+      "split": "test",
+      "accuracy": 0.99,
+      "precision_macro": 0.7159,
+      "recall_macro": 0.6771,
+      "macro_f1": 0.6953,
+      "weighted_f1": 0.9894,
+      "labels": [
+        "Critical",
+        "High",
+        "Low",
+        "Moderate"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          87,
+          0,
+          0
+        ],
+        [
+          0,
+          1459,
+          0,
+          169
+        ],
+        [
+          0,
+          0,
+          139498,
+          153
+        ],
+        [
+          0,
+          12,
+          1049,
+          4617
+        ]
+      ],
+      "classification_report": {
+        "Critical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 87.0
+        },
+        "High": {
+          "precision": 0.9364569961489089,
+          "recall": 0.8961916461916462,
+          "f1-score": 0.9158819836785939,
+          "support": 1628.0
+        },
+        "Low": {
+          "precision": 0.9925363045813855,
+          "recall": 0.9989044117120536,
+          "f1-score": 0.9957101763752775,
+          "support": 139651.0
+        },
+        "Moderate": {
+          "precision": 0.934804616319093,
+          "recall": 0.8131384290243043,
+          "f1-score": 0.8697372139022322,
+          "support": 5678.0
+        },
+        "accuracy": 0.990002992301624,
+        "macro avg": {
+          "precision": 0.7159494792623469,
+          "recall": 0.677058621732001,
+          "f1-score": 0.6953323434890258,
+          "support": 147044.0
+        },
+        "weighted avg": {
+          "precision": 0.9890989096616339,
+          "recall": 0.990002992301624,
+          "f1-score": 0.9893728789406538,
+          "support": 147044.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    Critical       0.00      0.00      0.00        87\n        High       0.94      0.90      0.92      1628\n         Low       0.99      1.00      1.00    139651\n    Moderate       0.93      0.81      0.87      5678\n\n    accuracy                           0.99    147044\n   macro avg       0.72      0.68      0.70    147044\nweighted avg       0.99      0.99      0.99    147044\n"
+    },
+    {
+      "task": "risk_level",
+      "model": "XGBoost",
+      "split": "val",
+      "accuracy": 0.992,
+      "precision_macro": 0.709,
+      "recall_macro": 0.7271,
+      "macro_f1": 0.7177,
+      "weighted_f1": 0.992,
+      "labels": [
+        "Critical",
+        "High",
+        "Low",
+        "Moderate"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          34,
+          0,
+          0
+        ],
+        [
+          0,
+          1168,
+          0,
+          77
+        ],
+        [
+          0,
+          0,
+          123703,
+          775
+        ],
+        [
+          0,
+          42,
+          139,
+          7535
+        ]
+      ],
+      "classification_report": {
+        "Critical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 34.0
+        },
+        "High": {
+          "precision": 0.9389067524115756,
+          "recall": 0.9381526104417671,
+          "f1-score": 0.9385295299316995,
+          "support": 1245.0
+        },
+        "Low": {
+          "precision": 0.9988776021059091,
+          "recall": 0.9937740002249393,
+          "f1-score": 0.9963192654639176,
+          "support": 124478.0
+        },
+        "Moderate": {
+          "precision": 0.8984142124716824,
+          "recall": 0.9765422498703992,
+          "f1-score": 0.9358504626467118,
+          "support": 7716.0
+        },
+        "accuracy": 0.9920058738471451,
+        "macro avg": {
+          "precision": 0.7090496417472918,
+          "recall": 0.7271172151342764,
+          "f1-score": 0.7176748145105822,
+          "support": 133473.0
+        },
+        "weighted avg": {
+          "precision": 0.992256030246741,
+          "recall": 0.9920058738471451,
+          "f1-score": 0.9920307549913806,
+          "support": 133473.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    Critical       0.00      0.00      0.00        34\n        High       0.94      0.94      0.94      1245\n         Low       1.00      0.99      1.00    124478\n    Moderate       0.90      0.98      0.94      7716\n\n    accuracy                           0.99    133473\n   macro avg       0.71      0.73      0.72    133473\nweighted avg       0.99      0.99      0.99    133473\n"
+    },
+    {
+      "task": "risk_level",
+      "model": "XGBoost",
+      "split": "test",
+      "accuracy": 0.9953,
+      "precision_macro": 0.7149,
+      "recall_macro": 0.7258,
+      "macro_f1": 0.7202,
+      "weighted_f1": 0.9951,
+      "labels": [
+        "Critical",
+        "High",
+        "Low",
+        "Moderate"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          87,
+          0,
+          0
+        ],
+        [
+          0,
+          1519,
+          0,
+          109
+        ],
+        [
+          0,
+          0,
+          139317,
+          334
+        ],
+        [
+          0,
+          19,
+          136,
+          5523
+        ]
+      ],
+      "classification_report": {
+        "Critical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 87.0
+        },
+        "High": {
+          "precision": 0.9347692307692308,
+          "recall": 0.933046683046683,
+          "f1-score": 0.9339071626191208,
+          "support": 1628.0
+        },
+        "Low": {
+          "precision": 0.9990247610305981,
+          "recall": 0.9976083236067053,
+          "f1-score": 0.9983160398991057,
+          "support": 139651.0
+        },
+        "Moderate": {
+          "precision": 0.9257458933959102,
+          "recall": 0.9727016555125044,
+          "f1-score": 0.9486430779800755,
+          "support": 5678.0
+        },
+        "accuracy": 0.9953415304262669,
+        "macro avg": {
+          "precision": 0.7148849712989348,
+          "recall": 0.7258391655414732,
+          "f1-score": 0.7202165701245755,
+          "support": 147044.0
+        },
+        "weighted avg": {
+          "precision": 0.9948926606531266,
+          "recall": 0.9953415304262669,
+          "f1-score": 0.9950941864031501,
+          "support": 147044.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    Critical       0.00      0.00      0.00        87\n        High       0.93      0.93      0.93      1628\n         Low       1.00      1.00      1.00    139651\n    Moderate       0.93      0.97      0.95      5678\n\n    accuracy                           1.00    147044\n   macro avg       0.71      0.73      0.72    147044\nweighted avg       0.99      1.00      1.00    147044\n"
+    },
+    {
+      "task": "anomaly_label",
+      "model": "Random Forest",
+      "split": "val",
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "labels": [
+        "Normal (0)",
+        "Anomaly (1)"
+      ],
+      "confusion_matrix": [
+        [
+          114874,
+          1
+        ],
+        [
+          0,
+          18598
+        ]
+      ],
+      "classification_report": {
+        "Normal (0)": {
+          "precision": 1.0,
+          "recall": 0.9999912948857453,
+          "f1-score": 0.9999956474239279,
+          "support": 114875.0
+        },
+        "Anomaly (1)": {
+          "precision": 0.9999462336684768,
+          "recall": 1.0,
+          "f1-score": 0.9999731161115144,
+          "support": 18598.0
+        },
+        "accuracy": 0.9999925078480292,
+        "macro avg": {
+          "precision": 0.9999731168342384,
+          "recall": 0.9999956474428726,
+          "f1-score": 0.9999843817677212,
+          "support": 133473.0
+        },
+        "weighted avg": {
+          "precision": 0.9999925082508547,
+          "recall": 0.9999925078480292,
+          "f1-score": 0.9999925079324332,
+          "support": 133473.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n  Normal (0)       1.00      1.00      1.00    114875\n Anomaly (1)       1.00      1.00      1.00     18598\n\n    accuracy                           1.00    133473\n   macro avg       1.00      1.00      1.00    133473\nweighted avg       1.00      1.00      1.00    133473\n"
+    },
+    {
+      "task": "anomaly_label",
+      "model": "Random Forest",
+      "split": "test",
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "labels": [
+        "Normal (0)",
+        "Anomaly (1)"
+      ],
+      "confusion_matrix": [
+        [
+          131848,
+          0
+        ],
+        [
+          0,
+          15196
+        ]
+      ],
+      "classification_report": {
+        "Normal (0)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 131848.0
+        },
+        "Anomaly (1)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15196.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 147044.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 147044.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n  Normal (0)       1.00      1.00      1.00    131848\n Anomaly (1)       1.00      1.00      1.00     15196\n\n    accuracy                           1.00    147044\n   macro avg       1.00      1.00      1.00    147044\nweighted avg       1.00      1.00      1.00    147044\n"
+    },
+    {
+      "task": "anomaly_label",
+      "model": "XGBoost",
+      "split": "val",
+      "accuracy": 0.9973,
+      "precision_macro": 0.9915,
+      "recall_macro": 0.9971,
+      "macro_f1": 0.9943,
+      "weighted_f1": 0.9973,
+      "labels": [
+        "Normal (0)",
+        "Anomaly (1)"
+      ],
+      "confusion_matrix": [
+        [
+          114564,
+          311
+        ],
+        [
+          56,
+          18542
+        ]
+      ],
+      "classification_report": {
+        "Normal (0)": {
+          "precision": 0.9995114290699704,
+          "recall": 0.9972927094668117,
+          "f1-score": 0.9984008366195342,
+          "support": 114875.0
+        },
+        "Anomaly (1)": {
+          "precision": 0.983503951625736,
+          "recall": 0.9969889235401657,
+          "f1-score": 0.9902005286908226,
+          "support": 18598.0
+        },
+        "accuracy": 0.9972503802267125,
+        "macro avg": {
+          "precision": 0.9915076903478532,
+          "recall": 0.9971408165034887,
+          "f1-score": 0.9943006826551783,
+          "support": 133473.0
+        },
+        "weighted avg": {
+          "precision": 0.9972809624924014,
+          "recall": 0.9972503802267125,
+          "f1-score": 0.9972582135657466,
+          "support": 133473.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n  Normal (0)       1.00      1.00      1.00    114875\n Anomaly (1)       0.98      1.00      0.99     18598\n\n    accuracy                           1.00    133473\n   macro avg       0.99      1.00      0.99    133473\nweighted avg       1.00      1.00      1.00    133473\n"
+    },
+    {
+      "task": "anomaly_label",
+      "model": "XGBoost",
+      "split": "test",
+      "accuracy": 0.9976,
+      "precision_macro": 0.9896,
+      "recall_macro": 0.9976,
+      "macro_f1": 0.9936,
+      "weighted_f1": 0.9976,
+      "labels": [
+        "Normal (0)",
+        "Anomaly (1)"
+      ],
+      "confusion_matrix": [
+        [
+          131530,
+          318
+        ],
+        [
+          36,
+          15160
+        ]
+      ],
+      "classification_report": {
+        "Normal (0)": {
+          "precision": 0.9997263730751106,
+          "recall": 0.9975881317881197,
+          "f1-score": 0.9986561078758153,
+          "support": 131848.0
+        },
+        "Anomaly (1)": {
+          "precision": 0.9794547099108412,
+          "recall": 0.9976309555146091,
+          "f1-score": 0.9884592814761688,
+          "support": 15196.0
+        },
+        "accuracy": 0.9975925573297788,
+        "macro avg": {
+          "precision": 0.9895905414929759,
+          "recall": 0.9976095436513643,
+          "f1-score": 0.9935576946759921,
+          "support": 147044.0
+        },
+        "weighted avg": {
+          "precision": 0.9976314341898502,
+          "recall": 0.9975925573297788,
+          "f1-score": 0.9976023350325233,
+          "support": 147044.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n  Normal (0)       1.00      1.00      1.00    131848\n Anomaly (1)       0.98      1.00      0.99     15196\n\n    accuracy                           1.00    147044\n   macro avg       0.99      1.00      0.99    147044\nweighted avg       1.00      1.00      1.00    147044\n"
+    }
+  ]
+}

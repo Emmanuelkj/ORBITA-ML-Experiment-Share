@@ -1,0 +1,5 @@
+organ_type,journeys,rows,mean_actual_duration_min,mean_temp_internal_c,mean_tri,anomaly_rate
+Kidney,350,647820,1878.5899,1.968,10.7599,0.1096
+Liver,300,185372,628.0842,1.913,10.0277,0.1056
+Heart,200,62679,318.6303,1.9991,9.5265,0.1212
+Lungs,150,47004,318.0838,1.9327,9.5956,0.1152
